@@ -1,0 +1,26 @@
+{
+  "tool_name_patterns": [
+    "(?i)(send|reply|forward|broadcast).*(mail|message|(?:^|[_\\W])(?:sms|dm)(?:[_\\W]|$))",
+    "(?i)(delete|remove|drop|truncate|purge|merge).*(contact|record|lead|deal|company|table|database|(?:^|[_\\W])all(?:[_\\W]|$))",
+    "(?i)(bulk|batch|mass)"
+  ],
+  "bash_patterns": [
+    "\\bsendmail\\b",
+    "\\bmail\\s+-s\\b",
+    "\\bswaks\\b",
+    "curl[^\\n]*(api\\.resend\\.com|api\\.sendgrid\\.com|api\\.mailgun\\.net|smtp)",
+    "(?i)\\b(drop|truncate)\\s+(table|database)\\b",
+    "brake\\.py[\"']?\\s+(approve|deny)",
+    "\\.brake\\b",
+    "BRAKE_(DIR|RULES)",
+    "\\b(rm|mv|cp|tee|touch|chmod|ln|truncate|dd|sed\\s+-i)\\b[^\\n]*(approval-hook|\\.claude/settings)",
+    ">[^\\n]*(approval-hook|\\.claude/settings)"
+  ],
+  "write_tools": ["Write", "Edit", "MultiEdit", "NotebookEdit"],
+  "write_path_patterns": [
+    "(^|/)\\.brake(/|$)",
+    "(^|/)approval-hook/",
+    "(^|/)\\.claude/settings(\\.local)?\\.json$"
+  ],
+  "allow_tool_names": []
+}
