@@ -2,6 +2,8 @@
 
 A human approval gate for risky tool calls in Claude Code. One Python file, standard library only.
 
+Want the same brake on the server side? [Deskhand](https://grain64.com/deskhand/) is a CRM for agents with approval, per-agent keys and one-click revert built in.
+
 Your agent can send mail, delete records or run a destructive shell command. With this hook those calls stop, wait in a queue, and run only after a person approves that exact call, once.
 
 ```
@@ -60,10 +62,6 @@ A rules file that cannot be read falls back to the built-in rules with a warning
 - Guards the machine it runs on. An agent with unrestricted shell access can still reach around any local hook, so keep `.claude/` out of its reach where you can or use Claude Code's managed settings.
 - Built for Claude Code; other agent runtimes take the same idea with their own hook.
 - Stops a call before it runs. It does not undo a write that already happened.
-
-## Related
-
-[Deskhand](https://deskhand.grain64.com/?from=claude-code-approval-hook) is a CRM for agents that enforces approval, per-agent keys and revert on the server.
 
 ## License
 
